@@ -41,6 +41,7 @@ auxmoney
 avwunternehmensgruppe
 avwversicherungsmakler
 awin
+bagdresquistpartg
 baringa
 barmer
 bato
@@ -66,6 +67,7 @@ brunnerstühletischeobjektmöbel
 bsteuern
 bundesgesellschaftfürendlagerungbge
 bung
+businesspilot
 bwebrütereiweserems
 bwi
 böttcher
@@ -282,6 +284,7 @@ pipedrive
 pkfwms
 plancraft
 planinternational
+polizeiberlindirektionzspersb55
 pollmeiermassivholz
 pplwise
 ppt
@@ -346,6 +349,7 @@ statista
 stiftungwarentest
 stilord
 storymachine
+strabag
 ströer
 sumup
 sundaynatural
