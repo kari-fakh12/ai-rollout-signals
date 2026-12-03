@@ -41,6 +41,7 @@ auxmoney
 avwunternehmensgruppe
 avwversicherungsmakler
 awin
+bag
 bagdresquistpartg
 baringa
 barmer
@@ -92,6 +93,7 @@ cosuno
 cryptofinance
 currenta
 daimlertruck
+datacon
 deepjudge
 deichmann
 deickenengelsmaschinenfabrik
@@ -111,6 +113,7 @@ docuware
 dominihausverwaltungen
 drausbüttel
 drkurtwolff
+dtelektronensynchrotrondesypersonalabteilung
 döpfer
 döpferschulenschwandorf
 eagleburgmann
@@ -155,6 +158,7 @@ foodji
 fpsrechtsanwaltsgesellschaft
 frank
 freseniusaa
+funk
 gablerthermoform
 gambit
 gameduell
@@ -180,6 +184,7 @@ haufelexware
 hdi
 heimerlemeulecom
 hellofresh
+hensoldt
 hermesarzneimittel
 hfbsteuerberatungsgesellschaft
 hitchmanpartners
@@ -321,6 +326,7 @@ scanhausmarlow
 schmidbaurschaltanlagen
 schott
 schöneberg
+selectline
 serengetiparkhodenhagen
 servicehaussonnenhaldemsg
 shwwerkzeugmaschinen
