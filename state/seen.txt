@@ -43,6 +43,7 @@ avwversicherungsmakler
 awin
 bag
 bagdresquistpartg
+bakertilly
 baringa
 barmer
 bato
@@ -231,16 +232,19 @@ kreisausschussdesrheingautaunuskreises
 kskrealestatemanagement
 kuhnpartnerrechtsanwältesteuerberaterwirtschaftsprüfermbb
 käuffermanagement
+lafimdiakonie
 lambertschlun
 landeshauptstadtpotsdam
 leichtdigital
 leitwerk
 lemonmarkets
+lenze
 liebherrdigitaldevelopmentcenter
 lindner
 liqidlam
 liqidlig
 listan
+littlebird
 logisticaos
 lovehoney
 löwensteinmedtechn
