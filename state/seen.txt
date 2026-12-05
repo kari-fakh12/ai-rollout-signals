@@ -1,3 +1,4 @@
+1global
 3e
 8com
 aarealbank
@@ -60,6 +61,7 @@ bikbsbservice
 bikeleasing
 bildungscampusbtzrohrkloster
 bitmarck
+bliro
 blpdigital
 boehringeringelheimpharma
 bonialinternational
@@ -123,6 +125,7 @@ edri
 eewenergyfromwaste
 ege
 ejot
+elektrokreutzpointner
 ellerellerarchitekten
 embex
 energiesystemegroß
@@ -165,6 +168,7 @@ gambit
 gameduell
 gematik
 gemügebrmüllerapparatebau
+generalatomicsservices
 genobroker
 getyourguide
 gmsgourmet
@@ -195,6 +199,7 @@ hkt
 hochschulefürtechnikwirtschaftdessaarlandes
 hoerbiger
 holzlandbecker
+holzrichter
 hornetsecurity
 howogewohnungsbauges
 hsogroupbv
@@ -263,9 +268,11 @@ mekralang
 mentifylearn
 mercedesbenz
 merck
+metallstahlbauschmickler
 minderleinsmühleandreashubmann
 minolmesstechnikwlehmann
 moonfare
+moss
 mstransporte
 neoshare
 netz16
