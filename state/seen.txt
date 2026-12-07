@@ -270,6 +270,7 @@ mentifylearn
 mercedesbenz
 merck
 metallstahlbauschmickler
+millibartechnologies
 minderleinsmühleandreashubmann
 minolmesstechnikwlehmann
 moonfare
@@ -292,6 +293,7 @@ olympiaverlag
 onemobility
 onlinedoctor
 orbem
+ostbauosterburgerstraßen
 ostrom
 ottobock
 p3security
@@ -303,6 +305,7 @@ pipedrive
 pkfwms
 plancraft
 planinternational
+polara
 polizeiberlindirektionzspersb55
 pollmeiermassivholz
 pplwise
@@ -315,6 +318,7 @@ projectbay
 projectbayworkationhotel
 projecttogetherggmbh
 prokurasbeteiligungs
+prostaffschweiz
 rainforrentinternational
 raisin
 rallgemeineversicherung
@@ -338,6 +342,7 @@ scanhausmarlow
 schmidbaurschaltanlagen
 schott
 schöneberg
+seifertlogistics
 selectline
 serengetiparkhodenhagen
 servicehaussonnenhaldemsg
@@ -364,6 +369,7 @@ stackfuel
 stackworks
 stadtnortheim
 stadtsparkassesolingen
+stadtverwaltunggummersbach
 stadtwerkeesslingenamneckar
 stark
 statista
@@ -434,6 +440,7 @@ wongdoody
 wwm
 xcnt
 xolife
+xu
 xxxlutz
 yoursquares
 zabaginternational
