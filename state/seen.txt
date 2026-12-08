@@ -54,6 +54,7 @@ becker
 beckhoffautomation
 beglaubigt
 benuta
+betterdoc
 bgbaubgderbauwirtschaft
 bgprevent
 bgverkehr
@@ -171,6 +172,7 @@ gemügebrmüllerapparatebau
 generalatomicsservices
 genobroker
 getyourguide
+gigs
 gmsgourmet
 goodhood
 goodhoodnebenan
@@ -205,6 +207,7 @@ howogewohnungsbauges
 hsogroupbv
 hspsteuerkopfkollegensteuerberatungsgesellschaft
 hubside
+hws
 hymmenmaschinenanlagenbau
 hyplustechnology
 ideallebensversicherung
@@ -259,6 +262,7 @@ maintea
 mantruckbus
 maxbrain
 mayredelstahlmetallkonstruktionen
+mbasolutions
 medhochschulehannover
 mediglobe
 medizinischerdienstberlinbrandenburgkdör
@@ -270,9 +274,11 @@ mentifylearn
 mercedesbenz
 merck
 metallstahlbauschmickler
+meteocontrol
 millibartechnologies
 minderleinsmühleandreashubmann
 minolmesstechnikwlehmann
+momox
 moonfare
 moss
 mstransporte
@@ -361,6 +367,7 @@ sparkassefreiburg
 sparkassemünsterlandost
 speedgoat
 speira
+speiraheadquarters
 sportalliance
 spotmyenergy
 spread
@@ -390,6 +397,7 @@ technischehochschulenürnberggeorgsimonohmlandbayern
 technischeuniversitätbraunschweiglandniedersachsen
 tectake
 telecolumbusnetzleipzig
+tensordyne
 tgw
 thinkaboutit
 thoughtworks
@@ -410,6 +418,7 @@ tüvsüd
 uniassist
 uniontankeckstein
 uniper
+unit8
 universitätkassel
 universitätsklinikumkölnaör
 unternehmertum
@@ -431,8 +440,10 @@ webuildai
 wellendorffgoldcreationen
 werawerkzeuge
 werhahnnauen
+wibusystems
 wiethecontent
 wilhelmtheisheizungsbausanitinstallation
+windhoff
 winklercompany
 winnerspedition
 wirtschaftsgenossenschaftdeutschertierärzteeg
