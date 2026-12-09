@@ -11,6 +11,7 @@ adacversicherung
 adkochmarketing
 aedifion
 aggerenergie
+agilerobotsse
 airbusoperationswerkbremen
 akkodistechexperts
 alexanderthamm
@@ -165,6 +166,7 @@ frank
 freseniusaa
 funk
 gablerthermoform
+galekkowaldanlagenbau
 gambit
 gameduell
 gematik
@@ -241,6 +243,7 @@ kreisausschussdesrheingautaunuskreises
 kskrealestatemanagement
 kuhnpartnerrechtsanwältesteuerberaterwirtschaftsprüfermbb
 käuffermanagement
+königsinkasso
 lafimdiakonie
 lambertschlun
 landeshauptstadtpotsdam
@@ -450,6 +453,7 @@ wirtschaftsgenossenschaftdeutschertierärzteeg
 wongdoody
 wwm
 xcnt
+xebiadach
 xolife
 xu
 xxxlutz
