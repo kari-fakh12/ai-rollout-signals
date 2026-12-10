@@ -16,6 +16,7 @@ airbusoperationswerkbremen
 akkodistechexperts
 alexanderthamm
 alexianerit
+alfonswittrocköl
 allianz
 allianzone
 allitkunststofftechnik
@@ -113,6 +114,7 @@ dierigtextilwerke
 digitaleleuteschool
 dirkrossmann
 dkveuroservice
+dmgmoridigital
 dmtech
 docuware
 dominihausverwaltungen
@@ -136,6 +138,7 @@ engineeringpeople
 ennistadtservice
 ennovationhub
 epigenics
+eplan
 erwinjunkermaschinenfabrik
 es
 eurobaustoffhandelsgesellschaft
@@ -147,6 +150,7 @@ evotec
 excellingventures
 exoconmanagement
 externum
+famagwerkzeugfabrik
 fastrocket
 fernuniversitätinhagen
 ffpetfood
@@ -309,6 +313,7 @@ p3security
 pathwaysolutions
 patpatachon
 pattr
+pflegia
 philips
 pipedrive
 pkfwms
@@ -371,6 +376,7 @@ sparkassemünsterlandost
 speedgoat
 speira
 speiraheadquarters
+spiggletheismedizintechnik
 sportalliance
 spotmyenergy
 spread
@@ -381,6 +387,7 @@ stadtnortheim
 stadtsparkassesolingen
 stadtverwaltunggummersbach
 stadtwerkeesslingenamneckar
+stadtwerkeviernheim
 stark
 statista
 stiftungwarentest
@@ -427,6 +434,7 @@ universitätsklinikumkölnaör
 unternehmertum
 upvest
 valentumengineering
+ventoo
 verderscientific
 verwaltungsberufsgenossenschaftvbg
 virtusan
@@ -461,5 +469,6 @@ yoursquares
 zabaginternational
 zealnetwork
 zeinpharma
+zetaglobal
 zvkommverkehrssicherheit
 öragrechtsschutzversicherungs
