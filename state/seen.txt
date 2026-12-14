@@ -72,6 +72,7 @@ botsandpeopleproduct
 brosefahrzeugteile
 brunnerstühletischeobjektmöbel
 bsteuern
+bundesgerichtshof
 bundesgesellschaftfürendlagerungbge
 bung
 businesspilot
@@ -265,6 +266,7 @@ listan
 littlebird
 logisticaos
 lovehoney
+lsleasingservice
 löwensteinmedtechn
 magazino
 maintea
@@ -327,6 +329,7 @@ pollmeiermassivholz
 pplwise
 ppt
 pressedruckverlags
+prezero
 pricewaterhousecooperswpg
 privatize
 procuvia
@@ -443,6 +446,7 @@ verderscientific
 verwaltungsberufsgenossenschaftvbg
 virtusan
 visionm
+vivalyx
 vivantesnetzwerkfürgesundheit
 vivenu
 vonovia
@@ -456,6 +460,7 @@ wellendorffgoldcreationen
 werawerkzeuge
 werhahnnauen
 wibusystems
+wieeinfach
 wiethecontent
 wilhelmtheisheizungsbausanitinstallation
 windhoff
