@@ -64,6 +64,7 @@ bikbsbservice
 bikeleasing
 bildungscampusbtzrohrkloster
 bitmarck
+bkwengineering
 bliro
 blpdigital
 boehringeringelheimpharma
@@ -85,6 +86,7 @@ carmasec
 chapters
 check24
 chemnitzerverlagdruck
+christundcompany
 circle
 ckm
 clicksdigital
@@ -139,6 +141,7 @@ engelhart
 engineeringpeople
 ennistadtservice
 ennovationhub
+epicbrands
 epigenics
 eplan
 erwinjunkermaschinenfabrik
@@ -170,6 +173,7 @@ foodji
 fpsrechtsanwaltsgesellschaft
 frank
 freseniusaa
+fringsdienste
 funk
 gablerthermoform
 galekkowaldanlagenbau
@@ -336,6 +340,7 @@ procuvia
 projectbay
 projectbayworkationhotel
 projecttogetherggmbh
+prokuras
 prokurasbeteiligungs
 prostaffschweiz
 rainforrentinternational
@@ -405,6 +410,7 @@ sumup
 sundaynatural
 superhuman
 takecareimmobilien
+talenthafen
 talentspringacademy
 taxfix
 taxforce
@@ -416,6 +422,7 @@ tectake
 telecolumbusnetzleipzig
 tensordyne
 tgw
+thepauly
 thinkaboutit
 thoughtworks
 thoughtworksstandorthamburg
@@ -441,6 +448,7 @@ universitätsklinikumkölnaör
 unternehmertum
 upvest
 valentumengineering
+valuny
 ventoo
 verderscientific
 verwaltungsberufsgenossenschaftvbg
@@ -454,6 +462,7 @@ vossko
 wagnertoolingsystemsbaublies
 wago
 waitssoftwareprozessberatungsgesellschaft
+wbrandenburg
 wbstrainingberlin
 webuildai
 wellendorffgoldcreationen
@@ -462,6 +471,7 @@ werhahnnauen
 wibusystems
 wieeinfach
 wiethecontent
+wilhelmbrandenburg
 wilhelmtheisheizungsbausanitinstallation
 windhoff
 winklercompany
