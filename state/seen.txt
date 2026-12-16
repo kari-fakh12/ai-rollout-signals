@@ -39,6 +39,7 @@ artefactjobs
 artefactlinkedin
 aruxia
 assecor
+assona
 atania
 auxmoney
 avwunternehmensgruppe
@@ -179,6 +180,7 @@ gablerthermoform
 galekkowaldanlagenbau
 gambit
 gameduell
+gbagesellschaftfürbioanalytik
 gematik
 gemügebrmüllerapparatebau
 generalatomicsservices
@@ -367,6 +369,7 @@ schmidbaurschaltanlagen
 schott
 schöneberg
 seifertlogistics
+sekretariatderkultusministerkonferenz
 selectline
 serengetiparkhodenhagen
 servicehaussonnenhaldemsg
@@ -397,6 +400,7 @@ stackworks
 stadtnortheim
 stadtsparkassesolingen
 stadtverwaltunggummersbach
+stadtwerkeaugsburg
 stadtwerkeesslingenamneckar
 stadtwerkeviernheim
 stark
@@ -478,6 +482,7 @@ winklercompany
 winnerspedition
 wirtschaftsgenossenschaftdeutschertierärzteeg
 wongdoody
+wupsi
 wwm
 xcnt
 xebiadach
