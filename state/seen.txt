@@ -162,6 +162,7 @@ fernuniversitätinhagen
 ffpetfood
 finanzinformatik
 finetech
+finn
 finodataservices
 finovesta
 fintegraservice
@@ -170,6 +171,7 @@ flaiguhommelverbindungselemente
 flip
 flix
 flossbachvonstorch
+focused
 foodji
 fpsrechtsanwaltsgesellschaft
 frank
@@ -301,6 +303,7 @@ moss
 mstransporte
 neoshare
 netz16
+neueosnabrückerzeitung
 neuewege
 neurawork
 nexperia
@@ -377,6 +380,7 @@ shwwerkzeugmaschinen
 siemens
 signaliduna
 signalidunakrankenversicherung
+sinus
 skaylink
 smarktmehrwert
 smartly
