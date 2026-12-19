@@ -2,6 +2,7 @@
 3e
 8com
 aarealbank
+abcbauausbildungscentrumderbauwirtschaftmecklenburgvorpommern
 abtsportsline
 acadon
 aclue
@@ -320,6 +321,7 @@ odu
 okumaeurope
 olx
 olympiaverlag
+omterraglobal
 onemobility
 onlinedoctor
 orbem
