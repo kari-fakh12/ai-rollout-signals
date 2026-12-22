@@ -6,6 +6,7 @@ abcbauausbildungscentrumderbauwirtschaftmecklenburgvorpommern
 abtsportsline
 acadon
 aclue
+acpitsolutionsgrazfeldbachklagenfurt
 adac
 adacniedersachsensachsenanhalt
 adacversicherung
@@ -19,6 +20,7 @@ alexanderthamm
 alexianerit
 alfonswittrocköl
 allianz
+allianzglobalinvestors
 allianzone
 allitkunststofftechnik
 almedia
@@ -255,6 +257,7 @@ klettonlineweiterbildung
 klifovet
 klimainvestgreenconcepts
 klinikdrfranzdengler
+klinikumdertechnischenuniversitätmünchentumklinikumaör
 klinikumosnabrück
 klinikumwormsggmbh
 knorrbremse
@@ -315,6 +318,7 @@ neurawork
 nexperia
 nexsolve
 nexus
+nfon
 notion
 objektmdmd
 obungi
@@ -395,6 +399,7 @@ smartly
 smartlyio
 smasolartechnology
 softproject
+solarize
 sonarsource
 spardabanknürnbergeg
 sparkassefreiburg
@@ -426,6 +431,7 @@ sumup
 sundaynatural
 superhuman
 takecareimmobilien
+talbauhaus
 talenthafen
 talentspringacademy
 taxfix
@@ -484,6 +490,7 @@ webuildai
 wellendorffgoldcreationen
 werawerkzeuge
 werhahnnauen
+whowgames
 wibusystems
 wieeinfach
 wiethecontent
