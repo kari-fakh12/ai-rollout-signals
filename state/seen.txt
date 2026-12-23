@@ -37,6 +37,7 @@ applied
 applike
 aragkrankenversicherungs
 arbeitsservicestellefürinternationalestudienbewerbungenuniassist
+aroundhome
 artefact
 artefactjobs
 artefactlinkedin
@@ -108,6 +109,7 @@ cosuno
 cryptofinance
 currenta
 daimlertruck
+dasmassivehausbau
 datacon
 deepjudge
 deichmann
@@ -246,6 +248,7 @@ intersnack
 intersnackit
 isaraerospace
 itconfigall
+itebo
 josefrädlingerbauunternehmen
 jschmalz
 jupus
@@ -284,6 +287,7 @@ littlebird
 logisticaos
 lovehoney
 lsleasingservice
+luware
 löwensteinmedtechn
 magazino
 maintea
@@ -315,6 +319,7 @@ netz16
 neueosnabrückerzeitung
 neuewege
 neurawork
+newclimateinstitute
 nexperia
 nexsolve
 nexus
@@ -342,6 +347,7 @@ philips
 pipedrive
 pkfwms
 plancraft
+planetlabs
 planinternational
 polara
 polizeiberlindirektionzspersb55
@@ -352,6 +358,7 @@ pressedruckverlags
 prezero
 pricewaterhousecooperswpg
 privatize
+probat
 procuvia
 projectbay
 projectbayworkationhotel
@@ -376,6 +383,7 @@ rossmann
 rsearchitekteningenieure
 rsu
 rth
+rubrik
 rönnerverwaltungsgesellschaft
 sander
 sartoriuscorporateadministration
@@ -466,6 +474,7 @@ uniontankeckstein
 uniper
 unit8
 universitätkassel
+universitätpassau
 universitätsklinikumkölnaör
 unternehmertum
 upvest
