@@ -76,6 +76,7 @@ blpdigital
 boehringeringelheimpharma
 bonialinternational
 botsandpeopleproduct
+brackalltron
 brosefahrzeugteile
 brunnerstühletischeobjektmöbel
 bsteuern
@@ -123,6 +124,7 @@ dhl
 diakonischeswerkspeyerkdör
 dieautobahndesbundesberlin
 dierigtextilwerke
+digitalagentur1
 digitaleleuteschool
 dirkrossmann
 dkveuroservice
@@ -249,6 +251,7 @@ intersnackit
 isaraerospace
 itconfigall
 itebo
+jako
 josefrädlingerbauunternehmen
 jschmalz
 jupus
@@ -295,6 +298,7 @@ mantruckbus
 maxbrain
 mayredelstahlmetallkonstruktionen
 mbasolutions
+mbn
 medhochschulehannover
 mediglobe
 medizinischerdienstberlinbrandenburgkdör
@@ -367,6 +371,7 @@ prokuras
 prokurasbeteiligungs
 prostaffschweiz
 puls
+quantumdigital
 rainforrentinternational
 raisin
 rallgemeineversicherung
@@ -403,6 +408,7 @@ signalidunakrankenversicherung
 sinus
 skaylink
 smarktmehrwert
+smarobix
 smartly
 smartlyio
 smasolartechnology
