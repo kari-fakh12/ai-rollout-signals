@@ -203,6 +203,7 @@ gigs
 gmsgourmet
 goodhood
 goodhoodnebenan
+gotecgorschlüter
 gotphoto
 grimmelandmaschinenfabrik
 guidecom
@@ -419,6 +420,7 @@ sonarsource
 spardabanknürnbergeg
 sparkassefreiburg
 sparkassemünsterlandost
+sparkasseschaumburg
 speedgoat
 speira
 speiraheadquarters
@@ -528,6 +530,7 @@ yoursquares
 zabaginternational
 zalando
 zealnetwork
+zeck
 zeinpharma
 zetaglobal
 zvkommverkehrssicherheit
