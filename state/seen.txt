@@ -6,6 +6,7 @@ abcbauausbildungscentrumderbauwirtschaftmecklenburgvorpommern
 abtsportsline
 acadon
 aclue
+acp
 acpitsolutionsgrazfeldbachklagenfurt
 adac
 adacniedersachsensachsenanhalt
@@ -133,6 +134,7 @@ dmtech
 docuware
 dominihausverwaltungen
 drausbüttel
+drevise
 drkurtwolff
 dtelektronensynchrotrondesypersonalabteilung
 döpfer
