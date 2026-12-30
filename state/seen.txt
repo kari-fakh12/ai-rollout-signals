@@ -303,6 +303,7 @@ maxbrain
 mayredelstahlmetallkonstruktionen
 mbasolutions
 mbn
+medacgesellschaftfürklinischespezialpräparate
 medhochschulehannover
 mediglobe
 medizinischerdienstberlinbrandenburgkdör
@@ -314,6 +315,7 @@ mentifylearn
 mercedesbenz
 merck
 metallstahlbauschmickler
+metaventis
 meteocontrol
 millibartechnologies
 minderleinsmühleandreashubmann
