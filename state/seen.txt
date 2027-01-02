@@ -325,6 +325,7 @@ momox
 moonfare
 moss
 mstransporte
+ndi
 neoshare
 netz16
 neueosnabrückerzeitung
@@ -496,6 +497,7 @@ unternehmertum
 upvest
 valentumengineering
 valuny
+vansprint
 ventoo
 verderscientific
 verwaltungsberufsgenossenschaftvbg
